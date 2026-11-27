@@ -1,5 +1,5 @@
 FROM maven:3.9-eclipse-temurin-11 AS build
-ARG BASE_URL=http://localhost:8080
+ARG BASE_URL=http://2.25.136.185:8080
 ARG HASH_SECRET=changeme-secret
 ARG JWT_SECRET=changeme-jwt-secret
 
